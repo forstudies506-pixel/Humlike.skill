@@ -75,3 +75,7 @@ It draws original adult characters, always clothed. It does not copy known chara
 
 - Body mesh and shape data: [MakeHuman](https://github.com/makehumancommunity/makehuman), assets released under CC0. They are downloaded on the first run and are not stored here.
 - Fonts: Anton, Bangers, Comic Neue, Federo, Limelight, Londrina Solid, Playfair Display SC and Poiret One, under the SIL Open Font License. Their licences are in `skills/humlike/fonts/licenses`.
+
+## License
+
+[MIT](LICENSE). You can use, change and share it, as long as you keep the copyright notice. The fonts and the MakeHuman data keep their own licences, listed under Credits.
