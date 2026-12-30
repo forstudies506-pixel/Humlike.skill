@@ -1,0 +1,10 @@
+# asked for: a hero in a suit of armour, slender hair, a fully masculine face, green eyes
+CHARACTER=dict(name='Tarrow Keld',sex='male',age=.12,build='heroic',height_cm=190,expression={'base':'determined','eyebrows-left-down':1.0,'eyebrows-right-down':1.0,'eyebrows-left-extern-up':.35,'eyebrows-right-extern-up':.35,'nose-compression':.45,'eye-left-opened-up':.30,'eye-right-opened-up':.30,'mouth-compression':.55,'mouth-depression':.40},
+ face=dict(base='strong',**{'chin/chin-width-incr':.55,'chin/chin-height-incr':.20,'chin/chin-cleft-incr':.35,'cheek/l-cheek-bones-incr':.55,'cheek/r-cheek-bones-incr':.55,'cheek/l-cheek-inner-decr':.45,'cheek/r-cheek-inner-decr':.45,'eyebrows/eyebrows-trans-down':.35,'nose/nose-hump-incr':.25,'nose/nose-scale-vert-incr':.15}),iris=(.030,.165,.068),brow=1.15,lashes=.85,
+ pose=dict(base='presenting',root=(-14,-6,1),spine=(14,20,-9),neck=(-19,-5,13),armR=dict(up=(-.42,-.90,-.06),fo=(-.10,-.93,.36),hd=(-.06,-.95,.30),pn=(.78,.0,-.62),hand='fist')),
+ costume=dict(top='long_sleeve',legs='fitted',footwear='shoes',belt=False,tucked=True,gloves=True,staff='plain',cape=dict(length=.90,margin=.52)),
+ hair=dict(style='swept',length=1.22,color=(.040,.026,.019),wind=(.80,.10,-.45),strands=56000),beard=dict(style='short'),ground='rock',
+ palette=dict(blush=.30,skin=(.43,.255,.170),top=(.050,.052,.058),trousers=(.030,.032,.040),footwear=(.030,.022,.018),gloves=(.040,.026,.018),cape=(.036,.058,.165),staff=(.055,.032,.020),metal=(.30,.20,.09)),
+ extras={'plate':dict(color=(.30,.315,.335),finish='metal',polish=.85,trim=('brass',.062)),'brass':dict(color=(.50,.315,.115),finish='metal',polish=.7),'mail':dict(color=(.125,.130,.138),finish='metal',polish=.35),'blade':dict(color=(.36,.375,.40),finish='metal',polish=.95),'sash':dict(color=(.020,.040,.095),finish='cloth',trim=('brass',.055))},
+ camera=dict(W=3000,H=4200,eye=(1.2,.6,26.),at=(.75,1.75,0.),focal=4560),light=dict(key_power=2.05,rim_power=1.35,face_rim=.24,exposure=.92),
+ background=dict(sky=[(.022,.034,.048),(.040,.058,.074),(.085,.100,.108),(.170,.150,.125),(.105,.090,.080)],glow=(.95,.66,.34),glow_at=(.40,.30),glow_power=.95,seed=11))

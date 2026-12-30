@@ -1,0 +1,12 @@
+{
+  "name": "humlike",
+  "description": "The humlike character drawing skill for Claude",
+  "owner": { "name": "forstudies506-pixel" },
+  "plugins": [
+    {
+      "name": "humlike",
+      "source": "./",
+      "description": "Draws believable people from one line of plain words: oil, comic, strip, ink, poster, art nouveau, cover, film poster or marble."
+    }
+  ]
+}
